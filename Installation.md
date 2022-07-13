@@ -14,8 +14,8 @@ The latest `dunesw` version can be found by running this command:
 
 Go to your directory in /dune/app and create a new directory
 <pre>cd /dune/app/users/your_user_name
-mkdir larsoft_nd
-cd larsoft_nd
+mkdir larsoft
+cd larsoft
 </pre>
 
 Setup a new local release:
